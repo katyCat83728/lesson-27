@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+</head>
+<body>
+    <p>Click the button to get the numbers sorted</p>
+    <button onclick="ascending()">Ascending</button>
+    <button onclick="descending()">Descending</button>
+    <p id="result"></p>
+    <script>
+
+    var points = [13,232,12,3,-1,543]
+    document.getElementById("result").innerHTML = points
+
+    function ascending(){
+        points.sort(function(a,b){return a-b})
+        document.getElementById("result").innerHTML = points
+    }
+    
+    function descending() {
+            points.sort(function (a, b) { return b-a })
+            document.getElementById("result").innerHTML = points
+        }
+    </script>
+</body>
+</html>
